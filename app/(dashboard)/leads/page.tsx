@@ -61,8 +61,8 @@ type Lead = {
   name: string;
   email?: string;
   phone?: string;
-  source?: string;
-  serviceInterest?: string;
+  source?: (typeof SOURCES)[number];
+  serviceInterest?: (typeof SERVICE_TYPES)[number];
   status: "new" | "contacted" | "converted" | "lost";
   notes?: string;
   createdAt: number;
