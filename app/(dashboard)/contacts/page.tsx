@@ -193,7 +193,8 @@ export default function ContactsPage() {
               : "No contacts yet. Add your first one."}
           </p>
         ) : (
-          <table className="w-full text-sm">
+          <div className="overflow-x-auto">
+          <table className="w-full min-w-[680px] text-sm">
             <thead>
               <tr className="border-b border-[#e5e3de] bg-[#f8f7f4]">
                 <th className="px-5 py-3 text-left text-xs font-semibold uppercase tracking-wider text-[#6b7280]">Name</th>
@@ -256,6 +257,7 @@ export default function ContactsPage() {
               ))}
             </tbody>
           </table>
+          </div>
         )}
       </div>
 
